@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pi Island DNS Documentation</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Pi Island DNS Documentation</h1>
+    </header>
+    <main>
+        <section>
+            <p>
+                This page documents has the setup for the two Raspberry Pis and what we did for DNS team.
+            </p>
+        </section>
+        <section>
+            <h2>Resources</h2>
+            <ul>
+                <li><a href="https://notebook.google.com/notebook/9b8bfc2c-82de-405f-a892-02953d1cfe56?authuser=4">Google Notebook</a></li>
+                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScAZ5TNA9xh-2lg_TvzIL00rcNKuI1NvqHJ3PgLUcUI3EwLOg/viewform?usp=header">Daily Worklog</a></li>
+                <li><a href="https://docs.google.com/document/d/1nS0onFpGVgY-Qp97cpHL-SJVDy-WiSLJwFlI_zuTYdU/edit?tab=t.0">Project Directions</a></li>
+            </ul>
+        </section>
+        <section>
+            <h2>Work Log</h2>
+            <h3>12/1/26: Setup</h3>
+            <ul>
+                <li>Set up both Raspberry Pi systems with monitors, keyboards, mice, updates, and Firefox.</li>
+                <li>Troubleshooted the router connection failing using ip a, ping, curl, and NetworkManager.</li>
+                <li>Manually gave the first Pi the address 192.168.0.235 and got into the Netgear router page.</li>
+            </ul>
+            <h3>12/3/26: Pi-hole Installation</h3>
+            <ul>
+                <li>Assigned the second Pi the address 192.168.0.236 and ran both.</li>
+                <li>Installed Pi-hole on both Pis after problems with internet.</li>
+                <li>Setup dns provider settings and got into the admin panel for Pi-hole</li>
+            </ul>
+            <h3>12/7/26: DNS Configuration</h3>
+            <ul>
+                <li>Created some dns records in Pi-hole.</li>
+                <li>Troubleshooted gateway and connectivity issues by resetting stuff and changing some network settings.</li>
+                <li>New IPs for both pis with each being 192.168.4.10 and 192.168.4.11 respectively. Also changed router default gateway to 192.168.4.1 and its IP address to 192.168.4.2</li>
+                <li>Pinged a custom domain and created instructions for other teams.</li>
+                <li>Julian followed the instructions correctly, confirming they were usable.</li>
+            </ul>
+            <h3>12/9/26: Testing Stuff</h3>
+            <ul>
+                <li>Shared DNS instructions with the other teams and got their IP addresses.</li>
+                <li>Tested ping to the print, chat, and file server.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Addresses for other servers</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>IP Address</th>
+                        <th>Domain</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Print Server</td>
+                        <td>192.168.1.10</td>
+                        <td>drhscitprint.org</td>
+                        <td>Pinged</td>
+                    </tr>
+                    <tr>
+                        <td>Chat Servers</td>
+                        <td>192.168.2.10, 192.168.2.11</td>
+                        <td>drhscitchat.org</td>
+                        <td>Pinged</td>
+                    </tr>
+                    <tr>
+                        <td>File Servers</td>
+                        <td>192.168.3.10, 192.168.3.11</td>
+                        <td>drhscitfile.org</td>
+                        <td>Pinged</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>

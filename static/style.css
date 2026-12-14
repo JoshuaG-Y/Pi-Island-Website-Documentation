@@ -1,0 +1,18 @@
+body {
+    background: #111111;
+    color: #dddddd;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: #cccccc;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #777777;
+    padding: 6px;
+}

@@ -12,7 +12,7 @@ Socket: `/home/student/www/flasktest.sock`
 
 ```bash
 sudo apt update
-sudo apt install -y git python3 python3-venv python3-pip python3-dev build-essential nginx
+sudo apt install -y git curl python3 python3-venv python3-pip python3-dev build-essential nginx
 ```
 
 ### 2. Create the app directory and clone the repository
@@ -56,11 +56,26 @@ systemctl status flasktest
 systemctl status nginx
 ```
 
+test gunicorn directly as nginx's user then test the same page through Nnginxginx:
+
+```bash
+sudo -u www-data curl -I --unix-socket /home/student/www/flasktest.sock http://localhost/
+curl -I http://localhost/
+```
+
 ## Update the app
 
 ```bash
 cd /home/student/www
 git pull
 venv/bin/pip install -r requirements.txt
+sudo systemctl restart flasktest
+```
+
+If `flasktest.service` changed, replace the restart command with:
+
+```bash
+sudo cp /home/student/www/flasktest.service /etc/systemd/system/flasktest.service
+sudo systemctl daemon-reload
 sudo systemctl restart flasktest
 ```

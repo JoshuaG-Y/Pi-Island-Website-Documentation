@@ -7,7 +7,6 @@ User=student
 Group=www-data
 WorkingDirectory=/home/student/www
 Environment=PATH=/home/student/www/venv/bin
-Environment=SCRIPT_NAME=/
 ExecStart=/home/student/www/venv/bin/gunicorn --workers 3 --bind unix:flasktest.sock -m 007 wsgi:app
 Restart=always
 RestartSec=5
